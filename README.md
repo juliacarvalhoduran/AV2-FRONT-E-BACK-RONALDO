@@ -6,7 +6,7 @@
 
 - **Instituição:** Centro Universitário 7 de Setembro - UNI7
 - **Curso:** Sistemas de Informação
-- **Aluna:** Júlia Carvalho Duran
+- **Aluna:** Julia Carvalho Duran
 - **Matrícula:** 56054513
 - **E-mail acadêmico:** 56054513@sempreuni7.com.br
 - **Professor:** Ronaldo
