@@ -1,0 +1,19 @@
+# Dependências
+node_modules/
+
+# Arquivos de compilação
+.next/
+out/
+dist/
+build/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Arquivos do macOS
+.DS_Store
